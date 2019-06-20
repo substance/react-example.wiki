@@ -12,12 +12,7 @@ Proin nisi lacus, sollicitudin vitae metus ut, imperdiet cursus eros. Pellentesq
 
 Nam eget lacinia ante. Nullam tellus nulla, pharetra eu elit ac, pellentesque suscipit ante. Mauris tincidunt finibus nisi, vulputate suscipit diam sagittis sit amet. Aenean hendrerit metus cursus massa iaculis, sed suscipit urna accumsan. Morbi quis quam turpis. Duis iaculis enim pharetra, tempus urna at, sodales velit. Praesent vitae efficitur dolor. Duis egestas venenatis orci.
 
-This is a link to a wiki in the same folder [DomainDescription].
-
-An image via MD syntax:
-![](assets/fig1.jpg)
-
-An image via HTML
+This is a link to a wiki in the same folder [[DomainDescription]].
 
 <img src="assets/fig1.jpg">
 
