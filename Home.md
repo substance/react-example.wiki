@@ -23,4 +23,4 @@ An image via HTML
 
 Features
 
-- [Collaboration](features/Collaboration)
+- [[Collaboration]]
