@@ -1,3 +1,3 @@
 # Collaboration: Iteration I
 
-![](./assets/fig2.jpg)
+![](assets/fig2.jpg)
