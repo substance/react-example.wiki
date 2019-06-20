@@ -1,3 +1,3 @@
 # Collaboration: Iteration I
 
-!()[assets/fig2.jpg]
+<img src="assets/fig2.jpg" />
